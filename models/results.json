@@ -1,0 +1,14 @@
+{
+  "XGBoost": {
+    "mae": 11.56,
+    "rmse": 16.13,
+    "r2": 0.963,
+    "train_time_sec": 0.73
+  },
+  "LightGBM": {
+    "mae": 11.39,
+    "rmse": 15.94,
+    "r2": 0.9638,
+    "train_time_sec": 0.78
+  }
+}
